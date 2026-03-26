@@ -593,6 +593,35 @@ input:focus, select:focus {
   flex-direction: column;
   gap: 15px;
 }
+
+/* Speciální zarovnání pro časová pole v kalkulačce */
+
+.input-row[style*="gap:8px"] {
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.input-row[style*="gap:8px"] input[type="time"] {
+  width: 160px;
+  min-width: 90px;
+  margin: 0 6px;
+  padding: 11px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  font-family: inherit;
+  transition: 0.25s;
+  box-sizing: border-box;
+}
+
+.input-row input[type="time"]:focus {
+  border-color: #2a5298;
+  box-shadow: 0 0 0 2px rgba(42,82,152,0.2);
+  outline: none;
+  background: rgba(255,255,255,0.1);
+}
  
 .drinks-section {
   grid-column: 1 / -1;

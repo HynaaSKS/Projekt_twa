@@ -45,11 +45,15 @@ function Calculator() {
             <option value="female">Žena</option>
           </select>
         </div>
-        <div className="input-row" style={{display:"flex",gap:8,alignItems:"center",marginBottom:12}}>
-          <label htmlFor="start-time" style={{minWidth:32,textAlign:"right"}}>Od:</label>
-          <input id="start-time" type="time" value={start} onChange={e=>setStart(e.target.value)} style={{flex:1,minWidth:90}} />
-          <label htmlFor="end-time" style={{minWidth:32,textAlign:"right"}}>Do:</label>
-          <input id="end-time" type="time" value={end} onChange={e=>setEnd(e.target.value)} style={{flex:1,minWidth:90}} />
+        <div className="input-row" style={{marginBottom:12}}>
+          <div style={{display:'flex',flexDirection:'column',gap:8,width:'100%'}}>
+            <label htmlFor="start-time" style={{marginBottom:2,textAlign:'center',width:'100%'}}>Od:</label>
+            <input id="start-time" type="time" value={start} onChange={e=>setStart(e.target.value)} style={{width:'100%'}} />
+          </div>
+          <div style={{display:'flex',flexDirection:'column',gap:8,width:'100%',marginTop:12}}>
+            <label htmlFor="end-time" style={{marginBottom:2,textAlign:'center',width:'100%'}}>Do:</label>
+            <input id="end-time" type="time" value={end} onChange={e=>setEnd(e.target.value)} style={{width:'100%'}} />
+          </div>
         </div>
         <div className="drinks-section">
           <button onClick={()=>setShowOffer(true)} className="offer-toggle-btn">➕ Přidat z nabídky</button>
